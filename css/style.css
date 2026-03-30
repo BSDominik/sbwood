@@ -12,3 +12,17 @@ body {
     max-height: 70vh;
     object-fit: contain;
 }
+#nameSB{
+    font-size: 25px;
+}
+p {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    padding-left: 300px;
+    padding-right: 300px;
+}
+#starter{
+    font-size: 25px;
+    color: darkgoldenrod;
+}
