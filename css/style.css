@@ -1,0 +1,14 @@
+body {
+    background-image: url(../img/using/logo/bg.png);
+}
+
+.tagline {
+    font-size: 1.6rem;
+    white-space: nowrap;
+    font-weight: 400;
+}
+
+.carousel-item img {
+    max-height: 70vh;
+    object-fit: contain;
+}
